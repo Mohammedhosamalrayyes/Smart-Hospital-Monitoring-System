@@ -5,8 +5,8 @@
   "description": "Foundation for the Smart Hospital Monitoring System university project.",
   "type": "module",
   "engines": {
-    "node": ">=22 <23",
-    "npm": ">=10 <11"
+    "node": ">=22.x",
+    "npm": ">=10.x"
   },
   "workspaces": [
     "frontend",
