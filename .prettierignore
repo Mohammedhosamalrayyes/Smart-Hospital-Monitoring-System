@@ -1,0 +1,11 @@
+node_modules/
+dist/
+functions/lib/
+coverage/
+.firebase/
+.firebase-emulator-data/
+*.log
+package-lock.json
+firebase-debug.log
+firestore-debug.log
+ui-debug.log

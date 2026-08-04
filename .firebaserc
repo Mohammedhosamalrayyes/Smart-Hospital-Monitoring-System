@@ -1,0 +1,10 @@
+{
+  "projects": {
+    "default": "demo-smart-hospital-gaza",
+    "local": "demo-smart-hospital-gaza",
+    "dev": "placeholder-smart-hospital-dev",
+    "prod": "placeholder-smart-hospital-prod"
+  },
+  "targets": {},
+  "etags": {}
+}
