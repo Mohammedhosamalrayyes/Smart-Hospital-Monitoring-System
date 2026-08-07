@@ -72,7 +72,7 @@ export function LoginPage() {
           <h1>See synthetic monitoring clearly.</h1>
           <p>
             A calm, secure workspace for exploring synthetic hospital-monitoring
-            workflows in a local emulator environment.
+            workflows in a CLOUD DEMO environment.
           </p>
           <div className="login-signal-list" aria-label="Platform highlights">
             <span>
@@ -106,7 +106,7 @@ export function LoginPage() {
       </section>
       <section className="login-panel" aria-labelledby="login-title">
         <div className="login-panel-header">
-          <span className="synthetic-badge">Local emulator</span>
+          <span className="synthetic-badge">CLOUD DEMO</span>
           <span className="secure-login-cue">
             <FontAwesomeIcon icon={faLock} aria-hidden="true" /> Secure sign-in
           </span>
